@@ -11,7 +11,7 @@
     <img src="img/epigraph-en-light.svg" alt="For all men tragically great are made so through a certain morbidness... All mortal greatness is but disease. — Herman Melville" width="720" />
   </picture>
   <br />
-  <sub>“凡悲剧性的伟人，皆源自某种病态……尘世的一切伟大，无非是病症。” —— 赫尔曼·梅尔维尔《白鲸》</sub>
+  <sub>“他是悲剧中的伟人，支配别人成了他人格的一种病态表现……人类的伟大是常与人类的病态相伴相生的。” —— 赫尔曼·梅尔维尔《白鲸》</sub>
 </p>
 
 </div>

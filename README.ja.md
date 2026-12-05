@@ -11,7 +11,7 @@
     <img src="img/epigraph-en-light.svg" alt="For all men tragically great are made so through a certain morbidness... All mortal greatness is but disease. — Herman Melville" width="720" />
   </picture>
   <br />
-  <sub>「悲劇的に偉大な者はみな、ある種の病的なものによって作られる……人の世の偉大さとは、病にほかならぬ。」 —— ハーマン・メルヴィル『白鯨』</sub>
+  <sub>「彼は悲劇の中の偉人であり、他人を支配することがその人格の一つの病的な表れとなっていた……人間の偉大さは、常に人間の病的な性質と相伴って生まれる。」 —— ハーマン・メルヴィル『白鯨』</sub>
 </p>
 
 </div>
