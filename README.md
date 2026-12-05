@@ -4,11 +4,15 @@
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&duration=1000&pause=1000&color=5878FF&center=true&vCenter=true&multiline=true&repeat=false&random=true&width=900&height=30&lines=For+all+men+tragically+great+are+made+so+through+a+certain+morbidness...+)](https://git.io/typing-svg)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&duration=1000&pause=1000&color=5878FF&center=true&vCenter=true&multiline=true&repeat=false&random=true&width=900&height=30&lines=All+mortal+greatness+is+but+disease.)](https://git.io/typing-svg)
-
-<!-- For all men tragically great are made so through a certain morbidness...<br> All mortal greatness is but disease. -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/epigraph-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="img/epigraph-en-light.svg" />
+    <img src="img/epigraph-en-light.svg" alt="For all men tragically great are made so through a certain morbidness... All mortal greatness is but disease. — Herman Melville" width="720" />
+  </picture>
+  <br />
+  <sub>“For all men tragically great are made so through a certain morbidness... All mortal greatness is but disease.” — Herman Melville, <i>Moby-Dick</i></sub>
+</p>
 
 </div>
 
