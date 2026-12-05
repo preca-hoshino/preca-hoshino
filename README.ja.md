@@ -53,18 +53,21 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%">
+<br />
 <a href="https://github.com/shuosc/ShuYo"><img src="img/projects/shuyo.png" alt="ShuYo" width="72" height="72" /></a><br />
 <b><a href="https://github.com/shuosc/ShuYo">ShuYo</a></b><br />
 <sub>SHU友 —— 多機能な新世代の授業支援アプリ。</sub><br /><br />
 <img src="https://img.shields.io/badge/License-GPL--3.0-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/Flutter-000?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-000?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" />
 </td>
 <td align="center" valign="top" width="33%">
+<br />
 <a href="https://github.com/shuosc/ShuVPN"><img src="img/projects/shuvpn.png" alt="ShuVPN" width="72" height="72" /></a><br />
 <b><a href="https://github.com/shuosc/ShuVPN">ShuVPN</a></b><br />
 <sub>多機能な新世代の上海大学 VPN サービス。</sub><br /><br />
 <img src="https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/Flutter-000?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-000?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" />
 </td>
 <td align="center" valign="top" width="33%">
+<br />
 <a href="https://github.com/preca-hoshino/aethergate"><img src="img/projects/aethergate.png" alt="Æthergate" width="72" height="72" /></a><br />
 <b><a href="https://github.com/preca-hoshino/aethergate">Æthergate</a></b><br />
 <sub>sing-box マルチプロトコルプロキシクラスタ向けのコントロールプレーンと管理ポータル。</sub><br /><br />
@@ -73,6 +76,7 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
+<br />
 <a href="https://github.com/preca-hoshino/EndfieldStudio"><img src="img/projects/endfieldstudio.png" alt="EndfieldStudio" width="72" height="72" /></a><br />
 <b><a href="https://github.com/preca-hoshino/EndfieldStudio">EndfieldStudio</a></b><br />
 <sub>Unity アセット抽出ツール。VFS 復号、UnityFS 難読化解除、メディアデコードに対応。</sub><br /><br />
