@@ -43,7 +43,7 @@
 
 <a href="https://github.com/preca-hoshino/The-God-Emerges-Within"><img src="img/projects/the-god-emerges-within.png" alt="意识井" width="360" /></a><br />
 **[意识井](https://github.com/preca-hoshino/The-God-Emerges-Within)**<br />
-<sub>TapTap Spotlight Game Jam 2026 参赛作品。</sub>
+<sub>TapTap 聚光灯 Game Jam 2026 参赛作品。</sub>
 
 </div>
 
