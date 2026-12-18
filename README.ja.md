@@ -82,6 +82,13 @@
 <sub>Unity アセット抽出ツール。VFS 復号、UnityFS 難読化解除、メディアデコードに対応。</sub><br /><br />
 <img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/C%23-000?style=flat-square&amp;logo=csharp&amp;logoColor=white" alt="C%23" />
 </td>
+<td align="center" valign="top" width="33%">
+<br />
+<a href="https://github.com/preca-hoshino/EndfieldDirectLauncher"><img src="img/projects/endfielddirectlauncher.png" alt="EndfieldDirectLauncher" width="72" height="72" /></a><br />
+<b><a href="https://github.com/preca-hoshino/EndfieldDirectLauncher">EndfieldDirectLauncher</a></b><br />
+<sub>『アークナイツ：エンドフィールド』の公式ランチャーを経由せず、Endfield.exe を直接起動します。</sub><br /><br />
+<img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/Rust-000?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+</td>
 </tr>
 </table>
 </div>
@@ -90,7 +97,6 @@
 
 | 名前 | 概要 | 技術 | ライセンス |
 | :--- | :--- | :--- | :--- |
-| [**EndfieldDirectLauncher**](https://github.com/preca-hoshino/EndfieldDirectLauncher) | 『アークナイツ：エンドフィールド』の公式ランチャーを経由せず、Endfield.exe を直接起動します。 | ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-000?style=flat-square) |
 | [**shu-sso-poc**](https://github.com/preca-hoshino/shu-sso-poc) | 上海大学の統一認証（SSO）ログイン POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-otp-poc**](https://github.com/preca-hoshino/shu-otp-poc) | 上海大学の OTP トークンシステムから動的パスワードを取得する POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-seat-booking-poc**](https://github.com/preca-hoshino/shu-seat-booking-poc) | 上海大学のスペース予約管理システムの API 検証 POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |

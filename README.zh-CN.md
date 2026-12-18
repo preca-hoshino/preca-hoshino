@@ -82,6 +82,13 @@
 <sub>Unity 资源提取工具，支持 VFS 解密、UnityFS 反混淆与媒体解码。</sub><br /><br />
 <img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/C%23-000?style=flat-square&amp;logo=csharp&amp;logoColor=white" alt="C%23" />
 </td>
+<td align="center" valign="top" width="33%">
+<br />
+<a href="https://github.com/preca-hoshino/EndfieldDirectLauncher"><img src="img/projects/endfielddirectlauncher.png" alt="EndfieldDirectLauncher" width="72" height="72" /></a><br />
+<b><a href="https://github.com/preca-hoshino/EndfieldDirectLauncher">EndfieldDirectLauncher</a></b><br />
+<sub>绕过《明日方舟：终末地》官方启动器，直接启动 Endfield.exe 进入游戏。</sub><br /><br />
+<img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/Rust-000?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+</td>
 </tr>
 </table>
 </div>
@@ -90,7 +97,6 @@
 
 | 名称 | 简介 | 技术栈 | 许可证 |
 | :--- | :--- | :--- | :--- |
-| [**EndfieldDirectLauncher**](https://github.com/preca-hoshino/EndfieldDirectLauncher) | 绕过《明日方舟：终末地》官方启动器，直接启动 Endfield.exe 进入游戏。 | ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-000?style=flat-square) |
 | [**shu-sso-poc**](https://github.com/preca-hoshino/shu-sso-poc) | 上海大学统一身份认证（SSO）登录 POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-otp-poc**](https://github.com/preca-hoshino/shu-otp-poc) | 上海大学 OTP 令牌系统动态口令获取 POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-seat-booking-poc**](https://github.com/preca-hoshino/shu-seat-booking-poc) | 上海大学空间预约管理系统 API 验证 POC。 | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |

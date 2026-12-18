@@ -82,6 +82,13 @@
 <sub>Unity asset extraction tool with VFS decryption, UnityFS deobfuscation, and media decoding.</sub><br /><br />
 <img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/C%23-000?style=flat-square&amp;logo=csharp&amp;logoColor=white" alt="C%23" />
 </td>
+<td align="center" valign="top" width="33%">
+<br />
+<a href="https://github.com/preca-hoshino/EndfieldDirectLauncher"><img src="img/projects/endfielddirectlauncher.png" alt="EndfieldDirectLauncher" width="72" height="72" /></a><br />
+<b><a href="https://github.com/preca-hoshino/EndfieldDirectLauncher">EndfieldDirectLauncher</a></b><br />
+<sub>Bypasses the official launcher of Arknights: Endfield and starts Endfield.exe directly.</sub><br /><br />
+<img src="https://img.shields.io/badge/License-MIT-000?style=flat-square" alt="License" /> <img src="https://img.shields.io/badge/Rust-000?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+</td>
 </tr>
 </table>
 </div>
@@ -90,7 +97,6 @@
 
 | Name | Description | Stack | License |
 | :--- | :--- | :--- | :--- |
-| [**EndfieldDirectLauncher**](https://github.com/preca-hoshino/EndfieldDirectLauncher) | Bypasses the official launcher of Arknights: Endfield and starts Endfield.exe directly. | ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-000?style=flat-square) |
 | [**shu-sso-poc**](https://github.com/preca-hoshino/shu-sso-poc) | Shanghai University unified authentication (SSO) login POC. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-otp-poc**](https://github.com/preca-hoshino/shu-otp-poc) | Shanghai University OTP token system dynamic-code retrieval POC. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
 | [**shu-seat-booking-poc**](https://github.com/preca-hoshino/shu-seat-booking-poc) | Shanghai University space booking system API verification POC. | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-AGPL--3.0-000?style=flat-square) |
